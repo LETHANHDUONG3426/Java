@@ -1,0 +1,7 @@
+Số người trong hộ: 1
+Số nhà: 2
+Số CCCD: 123456789012
+Họ va Tên: le thanh duong
+Tuổi: 19
+Ngày tháng năm: 30/04/2006
+Công việc : sinh vien
